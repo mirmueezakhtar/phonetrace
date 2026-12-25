@@ -51,7 +51,7 @@ The window has two screens:
 
 **New case**: tick the permission box, fill in the case number and names, connect the unlocked phone, press **Detect phone**, enter the WhatsApp key (Android) or backup password (iPhone) if asked, then press **Start collection**. Progress shows live.
 
-**Results**: when it finishes, the window shows a left-side category menu (Overview, Photos, Deleted & recovered, Messages, WhatsApp, Calls, Contacts, Web history, Timeline, Apps, Flagged files, All files). Click a category to see its data in a table; the search box filters it. Buttons at the top: **Open full report** (the visual report with photo galleries in your browser), **Open folder**, and **New case**.
+**Results**: when it finishes, the window shows a left-side category menu (Overview, Photos, Deleted & recovered, Messages, Calls, Contacts, Web history, Calendar, Timeline, Apps, Flagged files, All files). WhatsApp chats are in the full report. Click a category to see its data in a table; the search box filters it. Buttons at the top: **Open full report** (the visual report with photo galleries in your browser), **Open folder**, and **New case**.
 
 You can also press **Open an existing case** on the first screen to browse the results of a case you collected earlier.
 

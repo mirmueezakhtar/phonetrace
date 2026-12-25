@@ -1,0 +1,11 @@
+.venv/
+cases/
+platform-tools/
+__pycache__/
+.pytest_cache/
+*.crypt*
+*.key
+build/
+dist/
+.buildenv/
+*.spec.bak

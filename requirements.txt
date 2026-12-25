@@ -1,0 +1,3 @@
+whatsapp-chat-exporter[crypt15]>=0.14
+iphone_backup_decrypt>=0.12
+pymobiledevice3>=11.83
